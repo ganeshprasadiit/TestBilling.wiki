@@ -1,4 +1,6 @@
 Reporting Studio : https://tekslate.com/report-studio/
+Report Studio Guide : http://public.dhe.ibm.com/software/data/cognos/documentation/docs/en/10.2.1/ug_cr_rptstd.pdf
+Framework Manager Guide : file:///C:/Users/V708921/Downloads/attachment_14805581_Framework_Manager.pdf
 
 # Cognos Tutorial Overview
 Welcome to the Cognos Tutorials by Cognos Experts. The intent of these tutorials is to provide in depth understanding of Cognos Tools.
