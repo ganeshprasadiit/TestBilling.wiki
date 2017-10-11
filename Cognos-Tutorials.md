@@ -1,3 +1,5 @@
+Reporting Studio : https://tekslate.com/report-studio/
+
 # Cognos Tutorial Overview
 Welcome to the Cognos Tutorials by Cognos Experts. The intent of these tutorials is to provide in depth understanding of Cognos Tools.
 In these tutorials, we will cover topics such as Roles, Filters, Data Acquisition, Project Creation and DataSources etc. We will also discuss in detail about Report Studio and Query Studio
