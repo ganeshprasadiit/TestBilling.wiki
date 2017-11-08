@@ -1,3 +1,11 @@
+DROP TABLE REGIONS;
+DROP TABLE COUNTRIES;
+DROP TABLE LOCATIONS;
+DROP TABLE DEPARTMENTS;
+DROP TABLE JOBS;
+DROP TABLE EMPLOYEES;
+DROP TABLE JOB_HISTORY;
+
 CREATE TABLE REGIONS
     ( region_id      NUMBER 
        CONSTRAINT  region_id_nn NOT NULL 
@@ -15,12 +23,14 @@ CREATE TABLE COUNTRIES
     ); 
 
 CREATE TABLE LOCATIONS
-    ( 	location_id    NUMBER(4) CONSTRAINT loc_id_pk PRIMARY KEY (location_id), 
-		street_address VARCHAR2(40), 
+    ( 	
+        location_id    NUMBER(4) , 
+		street_address VARCHAR2(40),
 		postal_code    VARCHAR2(12), 
-		city       VARCHAR2(30)	CONSTRAINT     loc_city_nn  NOT NULL, 
+		city       VARCHAR2(30)	CONSTRAINT loc_city_nn  NOT NULL, 
 		state_province VARCHAR2(25), 
-		country_id     CHAR(2)
+		country_id     CHAR(2),
+		CONSTRAINT loc_id_pk PRIMARY KEY (location_id)
     );
 
 CREATE TABLE departments
@@ -58,5 +68,5 @@ CREATE TABLE job_history
 		start_date    DATE CONSTRAINT    jhist_start_date_nn  NOT NULL, 
 		end_date      DATE CONSTRAINT    jhist_end_date_nn  NOT NULL, 
 		job_id        VARCHAR2(10) CONSTRAINT    jhist_job_nn  NOT NULL, 
-		department_id NUMBER(4),
+		department_id NUMBER(4)
 	) ;
