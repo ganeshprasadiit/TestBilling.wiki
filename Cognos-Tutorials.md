@@ -1,7 +1,6 @@
 Reporting Studio : https://tekslate.com/report-studio/
 Report Studio Guide : http://public.dhe.ibm.com/software/data/cognos/documentation/docs/en/10.2.1/ug_cr_rptstd.pdf
-Framework Manager Guide : file:///C:/Users/V708921/Downloads/attachment_14805581_Framework_Manager.pdf
-
+Report Studio Guide : https://sites.udel.edu/ire/files/2016/05/Report-Studio-User-Guide-10.2.1-2flbzmq.pdf
 # Cognos Tutorial Overview
 Welcome to the Cognos Tutorials by Cognos Experts. The intent of these tutorials is to provide in depth understanding of Cognos Tools.
 In these tutorials, we will cover topics such as Roles, Filters, Data Acquisition, Project Creation and DataSources etc. We will also discuss in detail about Report Studio and Query Studio
